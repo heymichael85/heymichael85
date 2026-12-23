@@ -1,30 +1,23 @@
 # <a href="https://www.linkedin.com/in/michael-henderson-863b28a5/">Michael Henderson</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
+I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I've put into enhancing security operations and processes!
 
+## 🛡️ SOC & Detection Engineering
 
-## ⚠️ Vulnerability Management Projects
-
-- **[Vulnerability Management Program Implementation](https://github.com/heymichael85/vulnerability-management-program)**
-- **[Programmatic Vulnerability Remediations (PowerShell and BASH)](https://github.com/joshcybertest/programmatic-vulnerability-remediations)**
+- **[Splunk SOC Home Lab](https://github.com/heymichael85/splunk-soc-home-lab)** — A full SOC pipeline built from scratch in VMware: Splunk Enterprise, Sysmon, and a Universal Forwarder collecting telemetry, with six MITRE ATT&CK techniques simulated via Atomic Red Team and detected with custom SPL alerts. Includes a documented defense-in-depth finding where a credential-dumping attempt was blocked by Windows itself before any detection was even needed.
 
 ## 🚨 Threat Hunting and Security Operations
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joshmadakor0/threat-hunting-scenario-tor)**
+- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/heymichael85/threat-hunting-scenario-tor)**
+
+## 🖥️ Endpoint Hardening
+
+- **[Windows 11 STIG Remediation Scripts](STIGS/)** — PowerShell scripts remediating DISA STIG findings on Windows 11 (event log sizing, audit policy, and other CIS/STIG baseline settings), each mapped to its STIG-ID and documentation.
 
 <hr/>
 
 ## 🤳 Connect With Me
 
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="Michael Henderson | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
-
-[twitter]: https://twitter.com/___________
-[youtube]: https://www.youtube.com/c/___________
-[instagram]: https://www.instagram.com/___________
 [linkedin]: https://linkedin.com/in/michael-henderson-863b28a5
-
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
