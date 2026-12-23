@@ -12,7 +12,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 ## 🖥️ Endpoint Hardening
 
-- **[Windows 11 STIG Remediation Scripts](STIGS/)** — PowerShell scripts remediating DISA STIG findings on Windows 11 (event log sizing, audit policy, and other CIS/STIG baseline settings), each mapped to its STIG-ID and documentation.
+- **[Windows 11 STIG Remediation Scripts](https://github.com/heymichael85/windows11-stig-remediation)** — PowerShell scripts remediating DISA STIG findings on Windows 11 (event log sizing, audit policy, and other CIS/STIG baseline settings), each mapped to its STIG-ID and documentation.
 
 <hr/>
 
